@@ -86,4 +86,5 @@ Add assertions using TestNG or JUnit.
 
 Logging
 
+
 Logs are configured via log4j2.xml and output to the console. You can also configure file-based logging if needed.
